@@ -1,0 +1,8 @@
+{
+  "agent_name": "Voice Receptionist Agent",
+  "agent_id": "69a00a713d3b41ca6c05e8ad",
+  "description": "Handles inbound voice calls, answers questions about business hours, location, and services using configured business information. Provides professional, conversational spoken responses to callers.",
+  "agent_type": "voice",
+  "accessor": "websocket",
+  "auto_generated": true
+}

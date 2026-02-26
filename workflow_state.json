@@ -1,0 +1,25 @@
+{
+  "agents": [
+    {
+      "agent_id": "69a00a713d3b41ca6c05e8ad",
+      "agent_name": "Voice Receptionist Agent",
+      "agent_type": "voice",
+      "provider": "OpenAI",
+      "model": "gpt-4.1",
+      "temperature": 0.4,
+      "top_p": 0.95,
+      "voice_config": {
+        "initiator": "human",
+        "message": "",
+        "language": "English",
+        "voice": "sage"
+      },
+      "image_output_config": null,
+      "file_output": false,
+      "tools": [],
+      "managed_agents": []
+    }
+  ],
+  "workflow_pattern": "single_agent",
+  "created_at": "2026-02-26"
+}
